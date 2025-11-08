@@ -18,7 +18,7 @@ local LocalPlayer = Players.LocalPlayer
 local Mouse = LocalPlayer:GetMouse()
 
 local Window = WindUI:CreateWindow({
-	Title = "MYSTIC HUB🔫 | v1  | ",
+	Title = "MYSTIC HUB ",
 	Icon = "menu",
 	Author = "MYSTIC HUB",
 	Folder = "yomoHubFolder",
@@ -29,7 +29,7 @@ local Window = WindUI:CreateWindow({
 })
 
 local button = Window:EditOpenButton({
-	Title = "MYSTIC HUBxGODHUB",
+	Title = "MYSTIC HUB",
 	Icon = "https://cdn.discordapp.com/attachments/1433456144948531373/1436359103734616164/145_20251107205407.png?ex=690f5128&is=690dffa8&hm=c49bf5317d9c2fb71b5535f9f6a91cb06fe6bb3909cbf58ef03f6d6293fe8461&",
 	CornerRadius = UDim.new(0,50),
 	StrokeThickness = 2,
